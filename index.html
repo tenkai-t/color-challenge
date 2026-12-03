@@ -64,7 +64,7 @@ const SND={
   over:()=>{tone(392,0,.2,'triangle',.16);tone(311,.18,.2,'triangle',.16);tone(233,.36,.4,'triangle',.16)}
 };
 function build(){
-  const n=Math.min(8,2+Math.floor((lv-1)/5)),d=Math.max(.5,16*Math.pow(.93,lv-1));
+  const n=Math.min(8,2+Math.floor((lv-1)/5)),d=16*Math.pow(.3/16,Math.min(39,lv-1)/39);
   const h=R(0,359),s=R(50,80),l=R(38,62),ol=l>50?l-d:l+d;
   odd=R(0,n*n-1);
   const g=$('#grid');g.style.gridTemplateColumns=`repeat(${n},1fr)`;
